@@ -1,0 +1,49 @@
+/*CREATE DATABASE rideshare;
+USE rideshare;
+
+
+CREATE TABLE rides (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    driver VARCHAR(100),
+    from_city VARCHAR(100),
+    to_city VARCHAR(100),
+    date DATE,
+    seats INT
+);
+USE rideshare;
+select * from rides;
+
+drop table rides;
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(150) UNIQUE NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    phone VARCHAR(20),
+    car_type VARCHAR(100),
+    number_plate VARCHAR(20),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+
+CREATE TABLE rides (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    driver_id INT NOT NULL,
+    from_city VARCHAR(100),
+    to_city VARCHAR(100),
+    date DATE,
+    time TIME,
+    seats INT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (driver_id) REFERENCES users(id)
+);
+CREATE TABLE bookings (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    ride_id INT NOT NULL,
+    passenger_id INT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (ride_id) REFERENCES rides(id),
+    FOREIGN KEY (passenger_id) REFERENCES users(id)
+);*/
+
+select * from bookings;
